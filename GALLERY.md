@@ -102,3 +102,9 @@ Fast-paced 60-second arcade shooter with retro-futuristic neon aesthetics. Aim, 
 [OrbitTracker 3D](https://orbital-echo.lovable.app/)
 
 Interactive 3D Earth showing real-time satellites and debris. Currently shows limited data (more objects will be shown with full API integration).
+
+## Maria Sanchez
+
+[Discover Peru](https://peru-compass-guide.lovable.app/)
+
+Explore the wonders of Peru. Plan where to go, what to eat, how to move around, and develop your perfect itinerary.
